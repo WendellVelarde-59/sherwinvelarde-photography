@@ -32,3 +32,7 @@ footer{margin-top:110px;padding:30px;color:#777;font-size:.8rem;border-top:1px s
 .lb img{display:block;max-width:92vw;max-height:88vh}
 .lb button{position:fixed;top:14px;right:18px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer}
 @media(max-width:600px){nav{gap:14px}li{flex-direction:column;gap:4px}.gallery{columns:2;column-gap:8px}}
+
+header img{width:min(260px,60vw)}
+.brand{font:600 clamp(2.2rem,6vw,3.6rem)/1 "Cormorant Garamond",serif;color:#e7cf9c}
+.brand small{display:block;margin-top:10px;font:500 .8rem Montserrat,sans-serif;letter-spacing:.5em;text-transform:uppercase;color:#a8a39a}
