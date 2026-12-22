@@ -1,1 +1,34 @@
-{ "works": [] }
+﻿{
+    "works":  [
+                  {
+                      "title":  "Portraits 1",
+                      "image":  "img/works/portraits-1.jpg",
+                      "category":  "Portraits"
+                  },
+                  {
+                      "title":  "Portraits 2",
+                      "image":  "img/works/portraits-2.jpg",
+                      "category":  "Portraits"
+                  },
+                  {
+                      "title":  "Portraits 3",
+                      "image":  "img/works/portraits-3.jpg",
+                      "category":  "Portraits"
+                  },
+                  {
+                      "title":  "Portraits 4",
+                      "image":  "img/works/portraits-4.jpg",
+                      "category":  "Portraits"
+                  },
+                  {
+                      "title":  "Portraits 5",
+                      "image":  "img/works/portraits-5.jpg",
+                      "category":  "Portraits"
+                  },
+                  {
+                      "title":  "Portraits 6",
+                      "image":  "img/works/portraits-6.jpg",
+                      "category":  "Portraits"
+                  }
+              ]
+}
