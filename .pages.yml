@@ -15,3 +15,8 @@ content:
         fields:
           - { name: title, label: Title, type: string }
           - { name: image, label: Image, type: image }
+          - name: category
+            label: Category
+            type: select
+            options:
+              values: [Portraits, Events, Products]

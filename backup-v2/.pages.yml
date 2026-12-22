@@ -1,0 +1,17 @@
+media:
+  input: img/works
+  output: img/works
+content:
+  - name: photos
+    label: Photos
+    type: file
+    path: data/works.json
+    format: json
+    fields:
+      - name: works
+        label: Photos
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: image, label: Image, type: image }
