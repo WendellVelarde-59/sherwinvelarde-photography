@@ -1,0 +1,46 @@
+﻿:root{--bg:#0b0b0b;--mute:#a8a39a;--line:#2b2b2b;--ink:#f2efe8}
+body{background:var(--bg);color:var(--ink)}
+body.warm{--bg:#f4efe6;--mute:#6b645a;--gold:#8a6a2a;--line:#d8cfbf;--ink:#1a1a1a;color-scheme:light}
+body.warm nav{background:linear-gradient(#f4efe6ee,transparent)}
+body.warm nav a{color:var(--ink)}
+body.warm header{background:radial-gradient(circle at 50% 40%,#fff,var(--bg) 70%)}
+body.warm .brand{color:#6b4f1a}
+body.warm footer{color:#6b645a;border-color:var(--line)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.07;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+header{position:relative;overflow:hidden}
+header>*:not(.hero-bg):not(.sparkles){position:relative;z-index:1}
+.hero-bg{position:absolute;inset:0;background:center/cover;opacity:0;transition:opacity 1.5s}
+.hero-bg.on{opacity:.4;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.12)}}
+.sparkles i{position:absolute;width:5px;height:5px;border-radius:50%;background:#f3d99b;box-shadow:0 0 12px 3px #d9b56d;opacity:0;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.9;transform:scale(1.6)}}
+.theme{background:none;border:1px solid var(--gold);color:var(--gold);border-radius:50%;width:30px;height:30px;cursor:pointer}
+.cursor{position:fixed;left:-14px;top:-14px;width:28px;height:28px;border:1px solid var(--gold);border-radius:50%;pointer-events:none;z-index:50;transition:width .2s,height .2s,margin .2s,background .2s}
+.cursor.big{width:52px;height:52px;margin:-12px 0 0 -12px;background:#d9b56d22}
+.hide{opacity:0;transform:translateY(30px)}
+section{transition:opacity .7s,transform .7s}
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:24px}
+.filters button{background:none;color:var(--ink);border:1px solid var(--line);padding:8px 18px;font:500 .75rem Montserrat,sans-serif;letter-spacing:.15em;text-transform:uppercase;cursor:pointer}
+.filters button.on,.filters button:hover{border-color:var(--gold);color:var(--gold)}
+.gallery figure{position:relative}
+.gallery figcaption{position:absolute;inset:auto 0 0;padding:34px 12px 10px;text-align:left;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;background:linear-gradient(transparent,#000d);color:#fff;opacity:0;transition:opacity .25s}
+.gallery figure:hover figcaption,.gallery figure:focus-visible figcaption{opacity:1}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.cards article{border:1px solid var(--line);padding:28px 20px}
+.cards h3{font:600 1.7rem "Cormorant Garamond",serif;color:var(--gold)}
+.cards p{color:var(--mute);margin:8px 0 14px}
+.cards strong{font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem}
+blockquote{max-width:620px;margin:auto;font:500 1.6rem/1.4 "Cormorant Garamond",serif}
+cite{display:block;margin-top:12px;color:var(--mute);font:400 .85rem Montserrat,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+details{max-width:700px;margin:auto;border-bottom:1px solid var(--line);padding:16px 0;text-align:left}
+summary{cursor:pointer;font-weight:500}
+details p{color:var(--mute);margin-top:8px}
+#booking{display:grid;gap:12px;max-width:520px;margin:auto}
+#booking input,#booking select{background:transparent;color:var(--ink);border:1px solid var(--line);padding:14px;font:inherit}
+#booking .btn{border:0;cursor:pointer}
+#bookstatus{color:var(--mute);font-size:.9rem}
+.lb .nav{top:50%;right:auto;left:8px;font-size:3rem}
+.lb .nav.r{left:auto;right:8px}
+.lb p{margin-top:10px;color:#ddd}
+@media(max-width:700px){nav{flex-wrap:wrap;gap:10px 14px}}
+@media(prefers-reduced-motion:reduce){.hero-bg.on,.sparkles i{animation:none}section{transition:none}}

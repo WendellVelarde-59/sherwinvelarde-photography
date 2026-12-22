@@ -1,0 +1,22 @@
+﻿main{counter-reset:sec}
+main section h2::before{counter-increment:sec;content:"0" counter(sec);display:block;margin-bottom:6px;font:500 .8rem Montserrat,sans-serif;letter-spacing:.4em;color:var(--mute)}
+main section{position:relative}
+main section::before{content:"";position:absolute;top:56px;left:50%;width:min(320px,60%);height:1px;translate:-50% 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+h2{text-shadow:0 0 28px #d9b56d33}
+.strip{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:14px 0;margin-top:0;font:500 .85rem Montserrat,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:var(--gold)}
+.strip span{display:inline-block;animation:slide 40s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:st;list-style:none;max-width:none}
+.steps li{display:block;position:relative;counter-increment:st;border:1px solid var(--line);padding:46px 18px 24px;text-align:center;transition:border-color .3s,transform .3s}
+.steps li::before{content:counter(st);position:absolute;top:10px;left:50%;translate:-50% 0;font:600 2rem "Cormorant Garamond",serif;color:var(--gold)}
+.steps li:hover{border-color:var(--gold);transform:translateY(-4px)}
+.steps b{display:block;font:600 1.3rem "Cormorant Garamond",serif;color:var(--ink)}
+.cards article{transition:border-color .3s,transform .3s,box-shadow .3s}
+.cards article:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 12px 30px #0006}
+.btn{transition:background .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:60;background:var(--gold)}
+.totop{position:fixed;right:16px;bottom:16px;z-index:45;width:42px;height:42px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--gold);color:var(--gold);text-decoration:none;opacity:0;pointer-events:none;transition:opacity .3s}
+.totop.on{opacity:1;pointer-events:auto}
+footer a{color:var(--gold)}
+@media(prefers-reduced-motion:reduce){.strip span{animation:none}.steps li,.cards article{transition:none}}
