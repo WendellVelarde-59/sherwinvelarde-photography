@@ -15,6 +15,17 @@
   <link rel="stylesheet" href="css/enhance.css">
   <link rel="stylesheet" href="css/polish.css">
   <link rel="icon" href="img/logo.png">
+  <style id="gallery-fix">
+    #portfolio .gallery{display:grid !important;columns:auto !important;grid-template-columns:repeat(3,1fr) !important;gap:10px !important;width:100% !important;max-width:1000px !important;margin:0 auto !important}
+    #portfolio .gallery figure{margin:0 !important;border:0 !important;aspect-ratio:4/5 !important;overflow:hidden !important;break-inside:auto !important;background:#111}
+    #portfolio .gallery figure:first-child{grid-column:span 2 !important;grid-row:span 2 !important;aspect-ratio:auto !important}
+    #portfolio .gallery img{display:block !important;width:100% !important;height:100% !important;object-fit:cover !important;object-position:center 25% !important}
+    #portfolio .filters{margin-bottom:22px}
+    @media(max-width:800px){
+      #portfolio .gallery{grid-template-columns:repeat(2,1fr) !important;gap:6px !important}
+      #portfolio .gallery figure:first-child{grid-column:span 2 !important;grid-row:auto !important;aspect-ratio:16/10 !important}
+    }
+  </style>
 </head>
 <body>
   <nav><a href="#portfolio">Portfolio</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#book">Book</a><button class="theme" aria-label="Switch light or dark theme">&#9680;</button></nav>
@@ -81,6 +92,7 @@
   <script src="js/polish.js"></script>
 </body>
 </html>
+
 
 
 
