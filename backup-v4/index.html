@@ -1,0 +1,100 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sherwin Velarde Photography</title>
+  <meta name="description" content="Photography by Sherwin Velarde. Message to book.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sherwin Velarde Photography">
+  <meta property="og:description" content="Portraits, events and product photography. Message to book.">
+  <meta property="og:url" content="https://wendellvelarde-59.github.io/sherwinvelarde-photography/">
+  <meta property="og:image" content="https://wendellvelarde-59.github.io/sherwinvelarde-photography/img/logo.png">
+  <link rel="stylesheet" href="css/enhance.css">
+  <link rel="stylesheet" href="css/polish.css">
+  <link rel="icon" href="img/logo.png">
+  <style id="gallery-fix">
+    #portfolio .gallery{display:grid !important;columns:auto !important;grid-template-columns:repeat(3,1fr) !important;gap:10px !important;width:100% !important;max-width:1000px !important;margin:0 auto !important}
+    #portfolio .gallery figure{margin:0 !important;border:0 !important;aspect-ratio:4/5 !important;overflow:hidden !important;break-inside:auto !important;background:#111}
+    #portfolio .gallery figure:first-child{grid-column:span 2 !important;grid-row:span 2 !important;aspect-ratio:auto !important}
+    #portfolio .gallery img{display:block !important;width:100% !important;height:100% !important;object-fit:cover !important;object-position:center 25% !important}
+    #portfolio .filters{margin-bottom:22px}
+    @media(max-width:800px){
+      #portfolio .gallery{grid-template-columns:repeat(2,1fr) !important;gap:6px !important}
+      #portfolio .gallery figure:first-child{grid-column:span 2 !important;grid-row:auto !important;aspect-ratio:16/10 !important}
+    }
+  </style>
+</head>
+<body>
+  <nav><a href="#portfolio">Portfolio</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#book">Book</a><button class="theme" aria-label="Switch light or dark theme">&#9680;</button></nav>
+  <header><div class="hero-bg"></div><div class="sparkles"></div>
+    <img src="img/logo.png" alt="Sherwin Velarde Photography logo" onerror="this.replaceWith(Object.assign(document.createElement('h1'),{textContent:'Sherwin Velarde Photography'}))">
+    <p>Moments, kept.</p>
+    <a class="btn" href="#contact">Book a shoot</a>
+  </header>
+  <div class="strip" aria-hidden="true"></div>
+  <main>
+    <section id="portfolio"><h2>Portfolio</h2><div class="filters"></div><div class="gallery"></div><p class="empty">Photos coming soon.</p></section>
+    <section id="services"><h2>Services</h2>
+      <ul>
+        <li><b>Portraits</b><span>Solo, couples and family sessions</span></li>
+        <li><b>Events</b><span>Birthdays, debuts and gatherings</span></li>
+        <li><b>Products</b><span>Clean photos for small businesses</span></li>
+      </ul>
+      <p class="note">Packages and rates: message us for a quote.</p>
+    </section>
+    <section id="packages"><h2>Packages</h2>
+      <div class="cards">
+        <article><h3>Portraits</h3><p>Solo, couple or family session.</p><strong>Message for a quote</strong></article>
+        <article><h3>Events</h3><p>Coverage for birthdays, debuts and gatherings.</p><strong>Message for a quote</strong></article>
+        <article><h3>Products</h3><p>Clean, bright photos for small businesses.</p><strong>Message for a quote</strong></article>
+      </div>
+      <p class="note">Rates depend on the date, location and hours.</p>
+    </section>
+    <section id="process"><h2>How it works</h2>
+      <ol class="steps">
+        <li><b>Message us</b><span>Tell us your date, location and idea.</span></li>
+        <li><b>Get a quote</b><span>We confirm the plan and the rate with you.</span></li>
+        <li><b>The shoot</b><span>We take the photos on the agreed day.</span></li>
+        <li><b>Your photos</b><span>We edit and send your final images.</span></li>
+      </ol>
+    </section>
+    <section id="about"><h2>About</h2><p>Sherwin Velarde Photography captures real moments with a clean, cinematic eye. From portraits to events and products, every shoot is planned around you, so the photos feel natural and look like you. Send us your date and idea, and we will take it from there.</p></section>
+    <!-- Reviews: remove the word hidden below once you have a real quote, with the client's permission -->
+    <section id="reviews" hidden><h2>Kind words</h2>
+      <blockquote>&ldquo;Add a real client quote here.&rdquo;<cite>Client name</cite></blockquote>
+    </section>
+    <section id="faq"><h2>FAQ</h2>
+      <details><summary>How do I book?</summary><p>Message us on Facebook with your date, location and the kind of shoot you want.</p></details>
+      <details><summary>How do I pay?</summary><p>Payment terms are confirmed in your quote.</p></details>
+      <details><summary>When do I get my photos?</summary><p>Delivery time is confirmed when you book.</p></details>
+      <details><summary>Can I reschedule?</summary><p>Yes. Message us as early as you can and we will find a new date.</p></details>
+    </section>
+    <section id="book"><h2>Request a booking</h2>
+      <form id="booking">
+        <input name="name" placeholder="Your name" aria-label="Your name" required>
+        <select name="service" aria-label="Service"><option>Portraits</option><option>Events</option><option>Products</option><option>Other</option></select>
+        <input name="date" type="date" aria-label="Preferred date">
+        <button class="btn" type="submit">Copy message and open Facebook</button>
+        <p id="bookstatus" role="status"></p>
+      </form>
+    </section>
+    <section id="contact"><h2>Book a session</h2>
+      <p>Send us your date, location and the kind of shoot you want.</p>
+      <a class="btn" href="https://www.facebook.com/profile.php?id=61554739978052" target="_blank" rel="noopener">Message on Facebook</a>
+    </section>
+  </main>
+  <footer>&copy; <span id="year"></span> Sherwin Velarde Photography</footer>
+  <script src="js/main.js"></script>
+  <script src="js/polish.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
