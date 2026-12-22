@@ -1,132 +1,140 @@
-﻿<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wendell Velarde | Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600;800&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font:16px/1.7 Inter,sans-serif;background:#090909;color:#9a9a9a}
-a{color:inherit;text-decoration:none}
-h1,h2,h3{color:#fff;text-transform:uppercase;line-height:1.05;letter-spacing:-.02em}
-h1{font-size:clamp(3rem,8vw,6.5rem);font-weight:800}
-h1 span,h2 span{display:block;font-weight:200}
-h2{font-size:2.6rem;margin-bottom:32px}
-h3{font-size:1.1rem;margin-bottom:8px}
-.label{letter-spacing:.6em;text-transform:uppercase;font-size:.75rem;margin-bottom:14px}
-.btn{display:inline-block;background:#e6004c;color:#fff;padding:14px 34px;font-weight:600;margin-top:24px}
-.hero{min-height:88vh;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:40px;padding:40px 8vw;text-align:right;background:linear-gradient(90deg,rgba(9,9,9,.3),rgba(9,9,9,.85)),url(hero.jpg) center/cover,radial-gradient(circle at 86% 24%,#ffcf8a66,transparent 24%),repeating-linear-gradient(90deg,#262626 0 118px,#161616 118px 121px)}
-.hero p{max-width:420px;margin:20px 0 0 auto;color:#c4c4c4}
-.dots{position:absolute;right:20px;top:36vh;display:grid;gap:12px}
-.dots a{width:7px;height:7px;background:#777;border-radius:50%}
-.dots a:first-child{background:#e6004c}
-nav{position:sticky;top:0;z-index:5;background:#1c1c1c;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:16px 8vw;border-block:1px solid #333;font-size:.8rem}
-nav b{color:#fff;font-size:1.1rem}
-nav div{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
-nav div a{padding:4px 0;border-bottom:2px solid transparent}
-nav div a.on{color:#e6004c;border-color:#e6004c}
-section{padding:96px 8vw;border-bottom:1px solid #262626;scroll-margin-top:70px}
-.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px;align-items:center}
-.about svg{width:100%;max-width:360px;margin:auto;filter:drop-shadow(0 30px 30px #000)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:#2c2c2c;border:1px solid #2c2c2c}
-.card{background:#111;padding:32px;transition:background .2s}
-a.card:hover{background:#1c1c1c}
-.row{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:24px 0;border-top:1px solid #2c2c2c}
-@media(max-width:600px){.row{grid-template-columns:1fr}.dots{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.card ul{padding-left:18px;font-size:.9rem}
-#certs .card{padding:18px}
-#certs ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-#certs li{font-size:.7rem;line-height:1.3;padding:5px 9px;border:1px solid #333;border-left:3px solid #e6004c;color:#ddd}
-.tools-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}.tools-grid figure{border:1px solid #2c2c2c;background:#111;padding:16px 6px;text-align:center;font-size:.75rem;color:#ddd}.tools-grid img{width:52px;height:52px;background:#eee;padding:8px;display:block;margin:0 auto 8px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sherwin Velarde Photography</title>
+  <meta name="description" content="Photography by Sherwin Velarde. Message to book.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sherwin Velarde Photography">
+  <meta property="og:description" content="Portraits, events and product photography. Message to book.">
+  <meta property="og:url" content="https://wendellvelarde-59.github.io/sherwinvelarde-photography/">
+  <meta property="og:image" content="https://wendellvelarde-59.github.io/sherwinvelarde-photography/img/logo.png">
+  <link rel="stylesheet" href="css/enhance.css">
+  <link rel="stylesheet" href="css/polish.css">
+  <link rel="icon" href="img/logo.png">
+  <style id="gallery-fix">
+    #portfolio .gallery{display:grid !important;columns:auto !important;grid-template-columns:repeat(3,1fr) !important;gap:10px !important;width:100% !important;max-width:1000px !important;margin:0 auto !important}
+    #portfolio .gallery figure{margin:0 !important;border:0 !important;aspect-ratio:4/5 !important;overflow:hidden !important;break-inside:auto !important;background:#111}
+    #portfolio .gallery figure:first-child{grid-column:span 2 !important;grid-row:span 2 !important;aspect-ratio:auto !important}
+    #portfolio .gallery img{display:block !important;width:100% !important;height:100% !important;object-fit:cover !important;object-position:center 25% !important}
+    #portfolio .filters{margin-bottom:22px}
+    @media(max-width:800px){
+      #portfolio .gallery{grid-template-columns:repeat(2,1fr) !important;gap:6px !important}
+      #portfolio .gallery figure:first-child{grid-column:span 2 !important;grid-row:auto !important;aspect-ratio:16/10 !important}
+    }
+  </style>
+  <style id="premium">
+    ::selection{background:#d9b56d;color:#000}
+    body{letter-spacing:.01em;-webkit-font-smoothing:antialiased}
+    nav{padding:22px 20px;gap:36px}
+    nav a{position:relative;font-size:.72rem;letter-spacing:.28em}
+    nav a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:#d9b56d;transition:width .3s}
+    nav a:hover::after{width:100%}
+    header{position:relative;gap:26px}
+    header::before{content:"";position:absolute;inset:18px;border:1px solid #d9b56d44;pointer-events:none;z-index:2}
+    header::after{content:"SCROLL";position:absolute;bottom:34px;left:50%;translate:-50% 0;font:500 .65rem Montserrat,sans-serif;letter-spacing:.5em;color:#d9b56d;z-index:2;padding-bottom:44px;background:linear-gradient(#d9b56d,#d9b56d) bottom center/1px 34px no-repeat;animation:cue 2s ease-in-out infinite}
+    @keyframes cue{50%{opacity:.35}}
+    header p{letter-spacing:.45em;font-size:.75rem}
+    .btn{padding:16px 44px;border:1px solid #d9b56d;background:transparent;color:#d9b56d;letter-spacing:.3em;transition:background .3s,color .3s}
+    .btn:hover,.btn:focus-visible{background:#d9b56d;color:#000;transform:none}
+    h2{background:linear-gradient(180deg,#f6e3b4,#c9a24f 55%,#9c7a32);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;font-weight:500;letter-spacing:.03em}
+    body.warm h2{background:none;color:#6b4f1a}
+    section{padding-top:150px}
+    main section::before{top:96px}
+    #portfolio .gallery figure{transition:outline-color .3s,transform .4s;outline:1px solid transparent;outline-offset:-1px}
+    #portfolio .gallery figure:hover{outline-color:#d9b56d}
+    #portfolio .gallery img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter .4s}
+    #portfolio .gallery figure:hover img{transform:scale(1.07)}
+    .cards article,.steps li{background:linear-gradient(160deg,#ffffff08,transparent 60%);backdrop-filter:blur(2px)}
+    .cards article:hover,.steps li:hover{border-color:#d9b56d;box-shadow:0 18px 40px #0008}
+    li b{letter-spacing:.02em}
+    details{padding:20px 0}
+    summary{list-style:none;display:flex;justify-content:space-between;gap:16px}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";color:#d9b56d;font-size:1.3rem;line-height:1;transition:rotate .3s}
+    details[open] summary::after{rotate:45deg}
+    #booking input,#booking select{background:#ffffff06;transition:border-color .25s}
+    #booking input:focus,#booking select:focus{outline:none;border-color:#d9b56d}
+    footer{margin-top:150px;padding:50px 20px;letter-spacing:.2em;text-transform:uppercase;font-size:.7rem}
+    footer::before{content:"";display:block;width:60px;height:1px;margin:0 auto 24px;background:#d9b56d}
+    .totop{border-radius:0}
+    @media(max-width:700px){header::before{inset:10px}section{padding-top:110px}main section::before{top:64px}nav{gap:12px 16px}}
+    @media(prefers-reduced-motion:reduce){header::after{animation:none}}
+  </style>
 </head>
 <body>
-<header class="hero"><img class="me" src="photo.jpg" alt="Wendell Velarde" style="width:min(340px,100%);aspect-ratio:4/5;object-fit:cover;margin-right:auto;border-bottom:6px solid #e6004c">
-<div>
-<h1><span>Wendell</span>Velarde</h1>
-<p>Software engineer at Accenture, freelance graphic designer and photographer.</p>
-<a class="btn" href="#work">Explore</a>
-</div>
-<div class="dots"><a href="#work" aria-label="About"></a><a href="#experience" aria-label="Experience"></a><a href="#projects" aria-label="Projects"></a><a href="#contact" aria-label="Contact"></a></div>
-</header>
-<nav>
-<a href="#"><b>WV.</b> Design and Code</a>
-<div><a href="#work">Work</a><a href="#cases">Case Studies</a><a href="#experience">Experience</a><a href="#skills">Capabilities</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#certs">Certificates</a><a href="#contact">Contact</a><a href="resume.html">Archive</a></div>
-</nav>
-<section id="work" class="about">
-<div>
-<p class="label">About</p>
-<h2><span>Creative</span>Technologist</h2>
-<p>I work in application and cloud support, design graphics, take photos and build front ends. I hold a BS in Information Technology from Bulacan Agricultural State College.</p>
-<a class="btn" href="resume.html">View resume</a>
-</div>
-<svg viewBox="0 0 300 270" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eee"/><stop offset=".5" stop-color="#777"/><stop offset="1" stop-color="#e6004c"/></linearGradient></defs><path fill="url(#g)" fill-rule="evenodd" d="M150 10 290 250H10ZM150 100 90 205h120Z"/><path fill="#000" opacity=".35" d="M150 10v90l60 105 80 45Z"/></svg>
-</section>
-<section id="cases">
-<p class="label">Case studies</p>
-<h2>Selected directions</h2>
-<div class="grid">
-<div class="card"><h3>Streetwear</h3><p>Case study coming soon.</p></div>
-<div class="card"><h3>Brand identity</h3><p>Case study coming soon.</p></div>
-<div class="card"><h3>Hospitality and editorial</h3><p>Case study coming soon.</p></div>
-</div>
-</section>
-<section id="experience">
-<p class="label">Experience</p>
-<h2>Timeline</h2>
-<div class="row"><p>Aug 2026 to present</p><div><h3>Associate Software Engineer</h3><p>Accenture, application and cloud support</p></div></div>
-<div class="row"><p>Freelance</p><div><h3>Graphic Designer and Photographer</h3><p>Design, photography and basic video editing</p></div></div>
-<div class="row"><p>Feb to May 2025</p><div><h3>IT and Web Development Intern</h3><p>Panrama Technologies</p></div></div>
-</section>
-<section id="skills">
-<p class="label">Capabilities</p>
-<h2>Skills</h2>
-<div class="grid">
-<div class="card"><h3>Creative</h3><p>Graphic design, UI/UX, photography, basic video editing</p></div>
-<div class="card"><h3>Development</h3><p>Front-end web, SQL, Power Automate</p></div>
-<div class="card"><h3>IT support</h3><p>Troubleshooting, networking, system administration, backup and recovery</p></div>
-</div>
-</section>
-<section id="tools"><p class="label">Tools</p><h2>Technical tools</h2><div class="tools-grid"><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt=""><figcaption>Python</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/react/react-original.svg" alt=""><figcaption>React</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/php/php-original.svg" alt=""><figcaption>PHP</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/javascript/javascript-original.svg" alt=""><figcaption>JavaScript</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/html5/html5-original.svg" alt=""><figcaption>HTML</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/css3/css3-original.svg" alt=""><figcaption>CSS</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mysql/mysql-original.svg" alt=""><figcaption>MySQL</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" alt=""><figcaption>Git</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/github/github-original.svg" alt=""><figcaption>GitHub</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/vscode/vscode-original.svg" alt=""><figcaption>VS Code</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/docker/docker-original.svg" alt=""><figcaption>Docker</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/photoshop/photoshop-original.svg" alt=""><figcaption>Photoshop</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/illustrator/illustrator-plain.svg" alt=""><figcaption>Illustrator</figcaption></figure><figure><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/premierepro/premierepro-original.svg" alt=""><figcaption>Premiere Pro</figcaption></figure></div></section>
-<section id="projects">
-<p class="label">Projects</p>
-<h2>Live work</h2>
-<div class="grid">
-<a class="card" href="https://momocartfranchise.com/"><h3>Momo Cart</h3><p>Franchise website front end</p></a>
-<a class="card" href="https://wendellvelarde-59.github.io/ephemeralvision/"><h3>EphemeralVision</h3><p>Creative studio website</p></a>
-<a class="card" href="https://wendellvelarde-59.github.io/sherwinvelarde-photography/"><h3>Sherwin Velarde Photography</h3><p>Photography and booking website</p></a>
-</div>
-</section>
-<section id="certs">
-<p class="label">Certificates</p>
-<h2>Badges and courses</h2>
-<div class="grid">
-<div class="card"><h3>Google Cloud</h3><ul>
-<li>Certified Partner Specialist: Gemini Enterprise Agent Development</li><li>Accelerate Development with Antigravity</li><li>Add Agents to Gemini</li><li>Deploy Gemini with Workspace Data Sources and Model Armor</li><li>Govern Agent Access with Gemini platform</li><li>Deploy an Agent with Agent Development Kit (ADK)</li><li>Evaluate and Improve Agent Development Kit Agents</li></ul></div>
-<div class="card"><h3>Microsoft Learn</h3><ul>
-<li><a href="https://lnkd.in/gzeBgbqB">Get started with Power Automate</a></li><li><a href="https://lnkd.in/gZUeT2ET">Identify Power Automate components</a></li><li><a href="https://lnkd.in/g35VnQT5">Demonstrate the capabilities of Power Automate</a></li><li><a href="https://lnkd.in/gnvJP2sA">Build a Power Automate flow</a></li><li><a href="https://lnkd.in/gF9d5rWJ">Build approval flows</a></li><li><a href="https://lnkd.in/gEhiqmj5">Optimize business processes with process advisor</a></li><li><a href="https://lnkd.in/gPhe6Ksh">First steps with Power Automate desktop</a></li><li><a href="https://lnkd.in/gzAN-iTT">Desktop app development essentials</a></li><li><a href="https://lnkd.in/eSmqXv7v">Handle variables</a></li><li><a href="https://lnkd.in/e8ixrHSf">Configure flow control</a></li><li><a href="https://lnkd.in/gbS2JanZ">Exception and error handling</a></li><li><a href="https://lnkd.in/gsa27vk9">Excel automation</a></li><li><a href="https://lnkd.in/gAu8iYtw">Generate flows by recording</a></li></ul></div>
-<div class="card"><h3>Skillsoft</h3><ul>
-<li>Amazon Redshift and QuickSight</li><li>AI-powered Cloud Platforms for DevOps</li><li>AI Integration with Terraform</li><li>Cloud Computing and MLOps</li><li>Azure Databricks and Data Pipelines</li><li>Monitoring Distributed Systems</li><li>Kubernetes Stateful Applications</li><li>Getting Started with GitHub Copilot</li><li>Jenkins for DevOps</li><li>SRE: Introduction to SRE</li><li>SRE: Reliability and Service Levels</li><li>AI and Machine Learning</li><li>Docker and Containerization Basics</li><li>CompTIA Data+: AI Concepts</li></ul></div>
-<div class="card"><h3>SAP and other</h3><ul>
-<li><a href="https://lnkd.in/ehzAJcay">Experiencing SAP AI</a></li><li>AMAXPH x Hikvision Technical Workshop</li><li>Understanding Intellectual Property (2024)</li></ul></div>
-</div>
-</section>
-<section id="contact">
-<p class="label">Contact</p>
-<h2><span>Start a</span>Project</h2>
-<a class="btn" href="mailto:wendellvelarde.it@gmail.com">Email me</a>
-<p style="margin-top:24px"><a href="https://www.linkedin.com/in/wendell-velarde/">LinkedIn</a> &bull; <a href="https://github.com/WendellVelarde-59">GitHub</a></p>
-</section>
-<script>
-const links=document.querySelectorAll('nav div a[href^="#"]');
-const watch=new IntersectionObserver(list=>list.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55%'});
-document.querySelectorAll('section').forEach(s=>watch.observe(s));
-</script>
+  <nav><a href="#portfolio">Portfolio</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#book">Book</a><button class="theme" aria-label="Switch light or dark theme">&#9680;</button></nav>
+  <header><div class="hero-bg"></div><div class="sparkles"></div>
+    <img src="img/logo.png" alt="Sherwin Velarde Photography logo" onerror="this.replaceWith(Object.assign(document.createElement('h1'),{textContent:'Sherwin Velarde Photography'}))">
+    <p>Moments, kept.</p>
+    <a class="btn" href="https://www.facebook.com/profile.php?id=61554739978052" target="_blank" rel="noopener">Message to book</a>
+  </header>
+  <div class="strip" aria-hidden="true"></div>
+  <main>
+    <section id="portfolio"><h2>Portfolio</h2><div class="filters"></div><div class="gallery"></div><p class="empty">Photos coming soon.</p></section>
+    <section id="services"><h2>Services</h2>
+      <ul>
+        <li><b>Portraits</b><span>Solo, couples and family sessions</span></li>
+        <li><b>Events</b><span>Birthdays, debuts and gatherings</span></li>
+        <li><b>Products</b><span>Clean photos for small businesses</span></li>
+      </ul>
+      <p class="note">Packages and rates: message us for a quote.</p>
+    </section>
+    <section id="packages"><h2>Packages</h2>
+      <div class="cards">
+        <article><h3>Portraits</h3><p>Solo, couple or family session.</p><strong>Message for a quote</strong></article>
+        <article><h3>Events</h3><p>Coverage for birthdays, debuts and gatherings.</p><strong>Message for a quote</strong></article>
+        <article><h3>Products</h3><p>Clean, bright photos for small businesses.</p><strong>Message for a quote</strong></article>
+      </div>
+      <p class="note">Rates depend on the date, location and hours.</p>
+    </section>
+    <section id="process"><h2>How it works</h2>
+      <ol class="steps">
+        <li><b>Message us</b><span>Tell us your date, location and idea.</span></li>
+        <li><b>Get a quote</b><span>We confirm the plan and the rate with you.</span></li>
+        <li><b>The shoot</b><span>We take the photos on the agreed day.</span></li>
+        <li><b>Your photos</b><span>We edit and send your final images.</span></li>
+      </ol>
+    </section>
+    <section id="about"><h2>About</h2><p>Sherwin Velarde Photography captures real moments with a clean, cinematic eye. From portraits to events and products, every shoot is planned around you, so the photos feel natural and look like you. Send us your date and idea, and we will take it from there.</p></section>
+    <!-- Reviews: remove the word hidden below once you have a real quote, with the client's permission -->
+    <section id="reviews" hidden><h2>Kind words</h2>
+      <blockquote>&ldquo;Add a real client quote here.&rdquo;<cite>Client name</cite></blockquote>
+    </section>
+    <section id="faq"><h2>FAQ</h2>
+      <details><summary>How do I book?</summary><p>Message us on Facebook with your date, location and the kind of shoot you want.</p></details>
+      <details><summary>How do I pay?</summary><p>Payment terms are confirmed in your quote.</p></details>
+      <details><summary>When do I get my photos?</summary><p>Delivery time is confirmed when you book.</p></details>
+      <details><summary>Can I reschedule?</summary><p>Yes. Message us as early as you can and we will find a new date.</p></details>
+    </section>
+    <section id="book"><h2>Request a booking</h2>
+      <form id="booking">
+        <input name="name" placeholder="Your name" aria-label="Your name" required>
+        <select name="service" aria-label="Service"><option>Portraits</option><option>Events</option><option>Products</option><option>Other</option></select>
+        <input name="date" type="date" aria-label="Preferred date">
+        <button class="btn" type="submit">Copy message and open Facebook</button>
+        <p id="bookstatus" role="status"></p>
+      </form>
+    </section>
+    <section id="contact"><h2>Book a session</h2>
+      <p>Send us your date, location and the kind of shoot you want.</p>
+      <a class="btn" href="https://www.facebook.com/profile.php?id=61554739978052" target="_blank" rel="noopener">Message on Facebook</a>
+    </section>
+  </main>
+  <footer>&copy; <span id="year"></span> Sherwin Velarde Photography</footer>
+  <script src="js/main.js"></script>
+  <script src="js/polish.js"></script>
 </body>
 </html>
+
+
+
+
+
+
 
 
 
