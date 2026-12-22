@@ -43,3 +43,4 @@ footer a{color:var(--gold)}
   #portfolio .gallery{grid-template-columns:repeat(2,1fr);gap:6px}
   #portfolio .gallery figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}
 }
+header img{width:min(520px,80vw)}
