@@ -48,3 +48,9 @@ header img{width:min(520px,80vw)}
 body header::after{display:none}
 body header img{width:min(440px,80vw,48svh)}
 body header{gap:12px}
+@media(max-width:600px){
+body nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;gap:20px;padding:12px 16px;background:#0b0b0bf2}
+body nav>*{flex:0 0 auto;white-space:nowrap}
+body.warm nav{background:#f4efe6f2}
+body section{padding-top:80px}
+}

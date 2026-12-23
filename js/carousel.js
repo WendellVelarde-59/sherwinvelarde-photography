@@ -11,7 +11,7 @@ function Carousel({ works }) {
     return () => clearInterval(t);
   }, [hold, i]);
   const btn = (label, d, mark) => h("button", { className: "cf-btn", "aria-label": label, onClick: () => go(d) }, mark);
-  return h("div", { onPointerEnter: () => setHold(true), onPointerLeave: () => setHold(false) },
+  return h("div", { onPointerEnter: () => setHold(true), onPointerLeave: () => setHold(false), onTouchStart: e => e.currentTarget.dataset.x = e.touches[0].clientX, onTouchEnd: e => { const d = e.changedTouches[0].clientX - e.currentTarget.dataset.x; if (Math.abs(d) > 40) go(d < 0 ? 1 : -1); } },
     h("div", { className: "cf-stage" }, works.map((w, k) => {
       let o = (k - i + n) % n;
       if (o > n / 2) o -= n;
@@ -39,3 +39,4 @@ fetch("data/works.json").then(r => r.json()).then(({ works }) => {
   ReactDOM.createRoot(sec).render(h(Carousel, { works }));
 });
 })();
+
