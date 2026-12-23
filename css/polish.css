@@ -44,3 +44,7 @@ footer a{color:var(--gold)}
   #portfolio .gallery figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}
 }
 header img{width:min(520px,80vw)}
+
+body header::after{display:none}
+body header img{width:min(440px,80vw,48svh)}
+body header{gap:12px}
